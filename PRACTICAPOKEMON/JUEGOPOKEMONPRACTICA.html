@@ -1,0 +1,157 @@
+    <!DOCTYPE html>
+
+    <head>
+
+        <meta >
+        <title>JUEGO POKEMON CHIVIADO</title>
+        <script src="./js/HOMEJUEGOPOKEMONPRACTICA.js"></script>
+        <link rel="stylesheet" href="./css/CSSJUEGOPOKEMONPRACTICA.css">
+
+
+    </head>
+    <body>
+        <section id="section_subtitulos">
+        <H2>SELECCIONA TU POKEMON</H1>
+        </section>
+
+
+        <section class="contenedor" id="seleccion_pokemon">
+
+        <section id ="botones">
+        
+        <section id="seccion_charizard">
+        <input type="radio" name="pokemon" id="charizard">
+        <label>CHARIZARD
+        <br>
+        <img src="FOTOSPRACTICAS/001.png" alt="Foto charizard" id="foto_charizard">
+        </label>
+        </section>
+
+
+        <section id="seccion_venusaur">
+        <input type="radio"  name="pokemon" id="venusaur">
+        <label>VENUSAUR
+        <br>
+        <img src="FOTOSPRACTICAS/003.png" alt="Foto venusaur" id="foto_venusaur">
+        </label>
+        </section>
+
+
+        <section id="seccion_blastoise">
+        <input type="radio"  name="pokemon" id="blastoise">
+        <label>BLASTOISE
+        <br>
+        <img src="FOTOSPRACTICAS/002.png" alt="Foto blastoise" id="foto_blastoise">
+        </label>
+        </section>
+        </section>
+        <section id="section_boton_seleccionar">
+        <button id="boton_seleccionar">SELECCIONAR</button>
+        </section>
+        </section>
+    
+        <section id="seccion_combatir">
+        <h2>Elegiste a <span>Pokemon</span></h2>
+
+        <div class="campo-batalla">
+            <div class="pokemon-jugador">
+                <img id="imagenMostrada" src="" alt="Imagen seleccionada">
+            </div>
+        <div class="pokemon-enemigo">
+            <img id="foto_mewtwo" src="FOTOSPRACTICAS/005.png" alt="Foto MewTwo">
+        </div>
+        </div>
+
+    <h3>Lucharas contra MewTwo</h3>
+    <button id="boton_luchar">LUCHAR</button>
+    </section>
+    
+        <section id="zona-batalla">
+        <section id="seleccion_ataques">
+
+        <h2>SELECCIONA EL ATAQUE QUE DESEAS USAR</h2>
+
+        <div class="ataques">
+        <button id="boton_ataque1">
+        <label><span id="nombre_ataque1">ATAQUE1</span></label>
+        <br>
+        <label>TIPO: <span id="tipo_ataque1">tipo</span></label>
+        <br>
+        <label>DAÑO: <span id="daño_ataque1">daño</span></label>
+        <br>
+        <label>COSTO: <span id="costo_ataque1" >costo</span></label>
+        </button>
+
+        <button id="boton_ataque2">
+        <label><span id="nombre_ataque2">ATAQUE2</span></label>
+        <br>
+        <label>TIPO: <span id="tipo_ataque2">tipo</span></label>
+        <br>
+        <label>DAÑO: <span id="daño_ataque2">daño</span></label>
+        <br>
+        <label>COSTO: <span id="costo_ataque2">costo</span></label>
+        </button>
+
+        <button id="boton_ataque3">
+        <label><span id="nombre_ataque3">ATAQUE3</span></label>
+        <br>
+        <label>TIPO: <span id="tipo_ataque3">tipo</span></label>
+        <br>
+        <label>DAÑO: <span id="daño_ataque3">daño</span></label>
+        <br>
+        <label>COSTO: <span id="costo_ataque3">costo</span></label>
+        </button>
+
+        <button id="boton_ataque4">
+        <label><span id="nombre_ataque4">ATAQUE4</span></label>
+        <br>
+        <label>TIPO: <span id="tipo_ataque4">tipo</span></label>
+        <br>
+        <label>DAÑO: <span id="daño_ataque4">daño</span></label>
+        <br>
+        <label>COSTO: <span id="costo_ataque4">costo</span></label>
+        </button>
+
+
+        <button id="boton_ataque5">
+        <label><span id="nombre_ataque5">ATAQUE5</span></label>
+        <br>
+        <label>TIPO: <span id="tipo_ataque5">tipo</span></label>
+        <br>
+        <label>DAÑO: <span id="daño_ataque5">daño</span></label>
+        <br>
+        <label>COSTO: <span id="costo_ataque5">costo</span></label>  
+        </button> 
+        </div>
+
+        </section>
+        <section id="mensajes"></section>
+        </section>
+
+        <section id="banner_datos">
+
+            <h2>TU TARJETA DE JUGADOR</h2>
+            <h3>Nombre: <span id="nombre_entrenador"></span></h3>
+            <h3>Tu pokemon es <span id="nombre_pokemon"></span></h3>
+            <h3>Su dalud es <span id="vida_pokemon"> </span> ps</h3>
+            
+        </section>
+
+        <section id="section_finalizado">
+            
+            <h2> El juego ha finalizado</h2>
+            <button id="boton_reiniciar">REINICIAR</button>
+        </section>
+
+
+
+
+
+
+    </body>
+
+
+
+
+
+    </html>
