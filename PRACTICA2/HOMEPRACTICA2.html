@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex Básica</title>
+  <script src="./js/PRACTICA2.js"></script>
+  <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+  <h1>Pokédex</h1>
+
+  <!-- Buscador -->
+  <section id="section-buscar-pokemon">
+    <h2>Buscar Pokémon</h2>
+    <input type="text" id="buscador" placeholder="Nombre del Pokémon">
+    <button onclick="buscarPokemon()">Buscar</button>
+    <button onclick="gestionarPokemones()">GESTIONAR POKEMONES</button>
+    <button onclick="gestionarAtaques()">GESTIONAR ATAQUES</button>
+    
+  </section>
+
+  <!-- Lista de Pokemones -->
+  <section id="section_lista_pokemones">
+    <h2>Lista de Pokémon</h2>
+    <ul id="listaPokemones"></ul>
+    
+    
+  </section>
+  <section id="secion-agregar-pokemon">
+    <button id="boton-atras-agregar"onclick="back()">ATRAS</button>
+    <h2>Agregar Nuevo Pokemon</h2>
+    <input type="text" id="nombre-pokemon" placeholder="Nombre del Pokémon">
+    <label for="tipos">Tipos:</label>
+    <select id="tipos" name="tipos" multiple>
+    </select>
+    <label for="ataques">Ataques:</label>
+    <select id="ataques" name="ataques" multiple required>
+    </select>
+    <input type="text" id="vida-pokemon" placeholder="Vida del Pokémon">
+    <label>FOTO:</label>
+    <input type="file" id="inputImagen" accept="image/*">
+    <input type="text" id="rareza-pokemon" placeholder="Rareza del Pokémon">
+    <button onclick="AddPokemon()">AGREGAR</button>
+  </section>
+  <br>
+  <section id="seccion-eliminar-pokemon">
+    <button id="boton-atras-eliminar" onclick="back()">ATRAS</button>
+    <input type="text" id="nombre-borrar-pokemon" placeholder="Nombre del Pokémon">
+    <button onclick="eliminarPokemonDesdeInput()">BORRAR</button>
+
+  </section>
+
+  <section id="section_detalles_pokemon">
+        <h2>Detalles del Pokémon </h2>
+    <div id="detallePokemon">SELECCIONASTE A: </div>
+  </section>
+
+
+  <!-- Detalle del Pokémon -->
+  <section id="section_ataques">
+    <button onclick="back()">ATRAS</button>
+    <h2>GESTION DE ATAQUES:</h2>
+    <section id="filtrar-ataques-gestion">
+    <h2>Buscar Ataque</h2>
+    <input type="text" id="buscador-ataque" placeholder="Nombre del Ataque">
+    <button onclick="filtrarAtaque()">Buscar</button>
+    </select>
+    </section>
+
+    <h3>Listado de Ataques</h3>
+    <section id="section-gestion-ataques">
+    
+    <section id="sectionlistaataques">
+    <ul id="listaAtaques"></ul>
+    </section>
+    <section id="section-gestionAta">
+    <h3>Gestion Ataques</h3>
+    <input type="text" id="nuevoAtaque" placeholder="Nombre del ataque">
+    <input type="number" id="danioAtaque" placeholder="Daño">
+    <button onclick="eliminarAtaqueDesdeInput()">Eliminar Ataque</button>
+    <button onclick="agregarAtaque()">Agregar Ataque</button>
+    </section>
+    </section>
+
+
+    
+
+    
+
+
+  </section>
+  
+  </section>
+
+  
+
+  </body>
+</html>

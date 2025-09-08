@@ -1,0 +1,251 @@
+#section-buscar-pokemon{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display:flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    gap: 15px; 
+    
+    padding: 10px;     
+    margin: 10px auto; 
+    max-width: 500px; 
+
+    background: #f5f5f5;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+#section-buscar-pokemon h2 {
+  margin-bottom: 0px;
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+}
+#section-buscar-pokemon button{
+
+    background: #b3b3b3;
+    color: black;
+    border:none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+#section-buscar-pokemon button:hover {
+  background:  rgb(97, 145, 233);
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background-image: url("../FOTOSPRACTICAS/background6.jpg");
+  background-repeat: no-repeat;     /* no repetir */
+  background-size: cover;           /* cubrir toda la pantalla */
+  background-position: center;   
+  background-attachment: fixed;     /* hace que el fondo sea estático */
+  margin: 0;
+  padding: 0;
+}
+#section_lista_pokemones{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+display: flex;   
+padding: 20px;
+max-width: 100%;
+flex-direction: column;
+margin-left: 2%;
+margin-right: 2%;
+background: #f5f5f5bb;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+#listaPokemones li {
+  display: flex;
+  flex-direction: column;   /* nombre arriba, imagen en medio, tipos abajo */
+  align-items: center;      /* centra horizontalmente */
+  text-align: center;       /* centra texto */
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  min-width: 220px;         /* tamaño mínimo para cada tarjeta */
+}
+
+#listaPokemones li:hover {
+  transform: scale(1.4);   /* efecto zoom */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  z-index: 2;              /* sobresale sobre otros */
+  background: rgb(97, 145, 233);
+}
+#listaPokemones li:hover img {
+  transform: scale(1.25); /* zoom solo a la imagen también */
+}
+#section_lista_pokemones h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#listaPokemones img {
+  width: 200px;            /* más responsivo */
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease; /* suaviza cambio */
+}
+#listaPokemones {
+  display: flex;              /* organiza en fila */
+  flex-direction: row;
+  gap: 15px;                  /* espacio entre pokémon */
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+  overflow-x: auto;           /* scroll horizontal */
+  overflow-y: hidden;         /* sin scroll vertical */
+  white-space: nowrap;        /* evita saltos de línea */
+}
+
+#secion-agregar-pokemon{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-left: 30%;
+    margin-right: 30%;
+    gap:15px
+
+}
+#secion-agregar-pokemon h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#secion-agregar-pokemon label{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#seccion-eliminar-pokemon{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-left: 30%;
+    margin-right: 30%;
+    gap:15px
+}
+
+#section_ataques{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.315);
+  border-radius: 15px;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+
+#section-gestion-ataques {
+  display: flex;
+  justify-content: center;   /* centra horizontalmente */
+  gap: 30px;                 /* espacio entre la lista y el panel de gestión */
+  margin: 20px auto;
+  background:#f5f5f59a; ;
+  border-radius: 15px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+
+#filtrar-ataques-gestion{
+  background: #f5f5f5;
+  display: flex;
+  border-radius: 15px;
+  margin-left: 30%;
+  margin-right: 30%;
+  padding: 20px;
+  flex-direction: column;
+  gap : 10px;
+  text-align: center;
+}
+#sectionlistaataques {
+  flex: 1;                   /* que ocupe espacio disponible */
+  display: flex;
+  justify-content: center;
+}
+
+#listaAtaques {
+  background: #f5f5f5bb;
+  border-radius: 15px;
+  max-height: 300px;   /* altura máxima */
+  overflow-y: auto;    /* scroll vertical */
+  padding: 10px 20px;  /* espacio interno */
+  list-style: none;    /* quita los puntos de la lista */
+  margin: 0;           /* quita márgenes por defecto */
+  width: 200px;        /* ancho fijo opcional */
+}
+#listaAtaques li {
+  background: white;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+#listaAtaques li:hover {
+  transform: scale(1.03);
+   background: rgb(45, 195, 255);
+}
+
+#section-gestionAta {
+  flex: 1; 
+  background-color: #f5f5f5;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-right: 30px;
+}
+
+#section_detalles_pokemon{
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  border-radius: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: 30%;
+  margin-right: 30%;
+  margin-bottom: 20px;
+  
+}
+
+.imagen-pokemon {
+  
+  width: 50%;
+
+}
+.ataques {
+  background: #eaeaea;
+  margin: 5%;
+  padding: 10px;
+  border-radius: 10px;
+}
+.tipos{
+  background: #eaeaea;
+  border-radius: 15px;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+
+
+
+
